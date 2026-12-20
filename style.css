@@ -1,0 +1,25 @@
+/* 방구석 백수전 정책 페이지. 색은 게임 Theme(Ink·Panel·Gold·Dim)에서 가져왔다. */
+:root { --ink:#181425; --bg:#1d2136; --panel:#262b44; --line:#3a4466; --text:#f4f4f4; --dim:#b9c3d9; --gold:#f6c531; --link:#8fb6ff; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.7 "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+main { max-width: 760px; margin: 0 auto; padding: 28px 20px 64px; }
+header { border-bottom: 2px solid var(--line); margin-bottom: 24px; padding-bottom: 16px; }
+.game { color: var(--gold); font-weight: 700; font-size: 14px; letter-spacing: .02em; margin: 0 0 4px; }
+h1 { font-size: 26px; line-height: 1.35; margin: 0 0 8px; }
+.meta { color: var(--dim); font-size: 14px; margin: 0; }
+.lang { float: right; font-size: 14px; }
+h2 { font-size: 19px; margin: 36px 0 10px; padding-left: 10px; border-left: 4px solid var(--gold); }
+h3 { font-size: 16px; margin: 20px 0 6px; }
+p, li { color: var(--text); }
+ul, ol { padding-left: 22px; }
+.note { color: var(--dim); font-size: 14px; }
+a { color: var(--link); }
+.table { overflow-x: auto; margin: 10px 0; }
+table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14px; background: var(--panel); }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--ink); color: var(--gold); white-space: nowrap; }
+.box { background: var(--panel); border: 1px solid var(--line); padding: 14px 16px; margin: 12px 0; }
+.cards a { display: block; background: var(--panel); border: 1px solid var(--line); color: var(--text); text-decoration: none; padding: 16px 18px; margin: 12px 0; font-weight: 700; }
+.cards a span { display: block; color: var(--dim); font-weight: 400; font-size: 14px; }
+footer { margin-top: 48px; color: var(--dim); font-size: 13px; border-top: 1px solid var(--line); padding-top: 14px; }
