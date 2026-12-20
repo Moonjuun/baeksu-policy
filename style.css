@@ -23,3 +23,13 @@ th { background: var(--ink); color: var(--gold); white-space: nowrap; }
 .cards a { display: block; background: var(--panel); border: 1px solid var(--line); color: var(--text); text-decoration: none; padding: 16px 18px; margin: 12px 0; font-weight: 700; }
 .cards a span { display: block; color: var(--dim); font-weight: 400; font-size: 14px; }
 footer { margin-top: 48px; color: var(--dim); font-size: 13px; border-top: 1px solid var(--line); padding-top: 14px; }
+/* 좁은 화면: 표를 행마다 카드로 쌓고, 칸 이름을 앞에 붙인다 */
+@media (max-width: 620px) {
+  table { min-width: 0; background: none; }
+  table, tbody, tr, td { display: block; width: 100%; }
+  tr:first-child { display: none; }
+  tr { background: var(--panel); border: 1px solid var(--line); margin: 0 0 12px; }
+  td { border: 0; border-bottom: 1px solid var(--line); padding: 8px 12px; }
+  td:last-child { border-bottom: 0; }
+  td::before { content: attr(data-label); display: block; color: var(--gold); font-size: 12px; font-weight: 700; }
+}

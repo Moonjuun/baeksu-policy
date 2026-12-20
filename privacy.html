@@ -21,10 +21,10 @@
 <h2>1. 처리하는 정보와 목적</h2>
 <div class="table"><table>
 <tr><th>구분</th><th>항목</th><th>목적</th></tr>
-<tr><td>기기 안에만 저장</td><td>게임 진행 기록(스테이지, 재화, 장비, 동료, 설정), 효과음·음악 음량, 안내를 봤는지 여부</td><td>게임을 이어서 하기. 운영자는 이 정보에 접근할 수 없습니다.</td></tr>
-<tr><td>광고<br>(Google AdMob)</td><td>광고 식별자(IDFA, iOS에서 추적을 허용한 경우에만), 기기·앱 정보(기종, OS 버전, 언어, 앱 버전), IP 주소와 그로부터 추정한 대략적 위치, 광고 노출·클릭·보상 완료 기록, 오류 정보</td><td>이용자가 누른 보상형 광고 표시, 부정 사용 방지, (허용한 경우) 맞춤형 광고</td></tr>
-<tr><td>결제<br>(RevenueCat)</td><td>기기에서 무작위로 만든 익명 사용자 ID, 구매 영수증·거래 번호·상품·구매 시각·가격과 통화, 스토어 계정의 나라, 앱 버전, 기기 종류, IP 주소</td><td>구매 확인과 지급, 구매 복원, 매출 집계, 나라별 판매 제한(유료 확률형 아이템)</td></tr>
-<tr><td>사용 통계<br>(Google Firebase Analytics)</td><td>앱 설치마다 무작위로 만든 앱 인스턴스 ID, 기기 종류, OS 버전, 언어, 나라·지역(IP로 추정), 앱 버전, 게임 안 행동 기록(진행 단계, 광고 시청, 구매, 접속 시간)</td><td>게임 개선과 오류 확인. 광고 식별자를 모으지 않고 광고에 쓰지 않습니다.</td></tr>
+<tr><td data-label="구분">기기 안에만 저장</td><td data-label="항목">게임 진행 기록(스테이지, 재화, 장비, 동료, 설정), 효과음·음악 음량, 안내를 봤는지 여부</td><td data-label="목적">게임을 이어서 하기. 운영자는 이 정보에 접근할 수 없습니다.</td></tr>
+<tr><td data-label="구분">광고<br>(Google AdMob)</td><td data-label="항목">광고 식별자(IDFA, iOS에서 추적을 허용한 경우에만), 기기·앱 정보(기종, OS 버전, 언어, 앱 버전), IP 주소와 그로부터 추정한 대략적 위치, 광고 노출·클릭·보상 완료 기록, 오류 정보</td><td data-label="목적">이용자가 누른 보상형 광고 표시, 부정 사용 방지, (허용한 경우) 맞춤형 광고</td></tr>
+<tr><td data-label="구분">결제<br>(RevenueCat)</td><td data-label="항목">기기에서 무작위로 만든 익명 사용자 ID, 구매 영수증·거래 번호·상품·구매 시각·가격과 통화, 스토어 계정의 나라, 앱 버전, 기기 종류, IP 주소</td><td data-label="목적">구매 확인과 지급, 구매 복원, 매출 집계, 나라별 판매 제한(유료 확률형 아이템)</td></tr>
+<tr><td data-label="구분">사용 통계<br>(Google Firebase Analytics)</td><td data-label="항목">앱 설치마다 무작위로 만든 앱 인스턴스 ID, 기기 종류, OS 버전, 언어, 나라·지역(IP로 추정), 앱 버전, 게임 안 행동 기록(진행 단계, 광고 시청, 구매, 접속 시간)</td><td data-label="목적">게임 개선과 오류 확인. 광고 식별자를 모으지 않고 광고에 쓰지 않습니다.</td></tr>
 </table></div>
 <p class="note">결제는 Apple(App Store)이 처리합니다. 카드 번호 등 결제 수단 정보는 운영자와 RevenueCat이 받지 않습니다.</p>
 
@@ -43,9 +43,9 @@
 <p>아래 업체는 게임 기능(광고, 결제 확인, 사용 통계)을 제공하기 위해 정보를 처리하며, 그 서버는 대한민국 밖에 있습니다. 정보는 해당 기능을 쓸 때(광고를 요청할 때, 결제·복원할 때, 앱을 켜고 쓰는 동안) 암호화된 인터넷 통신으로 보내집니다.</p>
 <div class="table"><table>
 <tr><th>받는 자</th><th>나라</th><th>항목</th><th>목적</th><th>보유 기간</th></tr>
-<tr><td>Google LLC<br>(AdMob, User Messaging Platform)<br><a href="https://policies.google.com/privacy">개인정보처리방침</a></td><td>미국 등 Google 서버 소재국</td><td>1장 "광고" 항목</td><td>광고 표시, 동의 관리, 부정 방지</td><td>Google 정책에 따름</td></tr>
-<tr><td>Google LLC<br>(Firebase Analytics)<br><a href="https://firebase.google.com/support/privacy">Firebase 개인정보 안내</a></td><td>미국 등</td><td>1장 "사용 통계" 항목</td><td>사용 통계</td><td>14개월</td></tr>
-<tr><td>RevenueCat, Inc.<br><a href="https://www.revenuecat.com/privacy">개인정보처리방침</a></td><td>미국</td><td>1장 "결제" 항목</td><td>구매 확인·복원, 매출 집계</td><td>2장과 같음</td></tr>
+<tr><td data-label="받는 자">Google LLC<br>(AdMob, User Messaging Platform)<br><a href="https://policies.google.com/privacy">개인정보처리방침</a></td><td data-label="나라">미국 등 Google 서버 소재국</td><td data-label="항목">1장 "광고" 항목</td><td data-label="목적">광고 표시, 동의 관리, 부정 방지</td><td data-label="보유 기간">Google 정책에 따름</td></tr>
+<tr><td data-label="받는 자">Google LLC<br>(Firebase Analytics)<br><a href="https://firebase.google.com/support/privacy">Firebase 개인정보 안내</a></td><td data-label="나라">미국 등</td><td data-label="항목">1장 "사용 통계" 항목</td><td data-label="목적">사용 통계</td><td data-label="보유 기간">14개월</td></tr>
+<tr><td data-label="받는 자">RevenueCat, Inc.<br><a href="https://www.revenuecat.com/privacy">개인정보처리방침</a></td><td data-label="나라">미국</td><td data-label="항목">1장 "결제" 항목</td><td data-label="목적">구매 확인·복원, 매출 집계</td><td data-label="보유 기간">2장과 같음</td></tr>
 </table></div>
 <p>국외 이전을 원하지 않으면 아래 5장의 방법으로 끄거나 게임을 쓰지 않을 수 있습니다. 사용 통계를 끄면 통계가 보내지지 않고, 맞춤형 광고를 거부해도 광고 보상은 그대로 받을 수 있습니다. 결제 확인 정보는 유료 상품을 사지 않으면 보내지지 않습니다.</p>
 
